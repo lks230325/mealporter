@@ -28,6 +28,7 @@ jobs:
       - name: Verify production bundle
         run: |
           test -f ./site/index.html
+          test -f ./site/robots.txt
           test -f ./site/manifest.json
           test -f ./site/.nojekyll
 

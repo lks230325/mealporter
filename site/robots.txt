@@ -1,0 +1,51 @@
+# Block all search engine & AI crawlers (Google, Naver, Daum, Bing, etc.)
+User-agent: *
+Disallow: /
+
+User-agent: Googlebot
+Disallow: /
+
+User-agent: Googlebot-Image
+Disallow: /
+
+User-agent: Googlebot-News
+Disallow: /
+
+User-agent: AdsBot-Google
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Yeti
+Disallow: /
+
+User-agent: NaverBot
+Disallow: /
+
+User-agent: Daum
+Disallow: /
+
+User-agent: Daumoa
+Disallow: /
+
+User-agent: bingbot
+Disallow: /
+
+User-agent: Applebot
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
