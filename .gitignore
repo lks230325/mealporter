@@ -1,0 +1,10 @@
+# Whitelist-only .gitignore:
+# Deploy ONLY the password-protected Executive Dashboard (site/) & GitHub Actions workflow (.github/).
+# Prevent all internal documents (.xlsx, .pdf, .docx), raw data dumps (data/),
+# 10-menu BI OS dashboard, and unencrypted local HTML/Python files from being committed to Public repo.
+/*
+!.gitignore
+!.github/
+!.github/**
+!site/
+!site/**

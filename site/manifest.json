@@ -1,0 +1,19 @@
+{
+  "name": "주식회사 밀포터 한우 경영진 대시보드",
+  "short_name": "밀포터 한우보고",
+  "description": "주식회사 밀포터 한우 출고 매출 · 구매자 지역 분포 · 등급별 지육가격 경영진 대시보드",
+  "start_url": "./?view=mobile",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f6",
+  "theme_color": "#1e3a8a",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%231e3a8a'/%3E%3Ctext x='64' y='56' font-family='sans-serif' font-size='26' font-weight='900' fill='%23ffffff' text-anchor='middle'%3E%EB%B0%80%ED%8F%AC%ED%84%B0%3C/text%3E%3Ctext x='64' y='92' font-family='sans-serif' font-size='26' font-weight='900' fill='%2338bdf8' text-anchor='middle'%3E%ED%95%9C%EC%9A%B0%EB%B3%B4%EA%B3%A0%3C/text%3E%3C/svg%3E",
+      "sizes": "128x128",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
